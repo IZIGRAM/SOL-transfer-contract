@@ -1,0 +1,13 @@
+[package]
+name = "transfer-manager"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "transfer_manager"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "1.18.15"
+borsh = { version = "1.5", features = ["derive"] }
+spl-token = { version = "4.0.0", features = ["no-entrypoint"] }
