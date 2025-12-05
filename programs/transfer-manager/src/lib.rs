@@ -2,6 +2,7 @@
 
 extern crate alloc;
 
+use alloc::format;
 use core::convert::TryInto;
 
 use borsh::{BorshDeserialize, BorshSerialize};
